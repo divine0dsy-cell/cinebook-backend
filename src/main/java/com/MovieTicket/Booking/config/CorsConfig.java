@@ -1,4 +1,4 @@
-package com.example.MovieTicketBooking.config;
+package com.MovieTicket.Booking.config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
